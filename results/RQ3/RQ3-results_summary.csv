@@ -1,0 +1,6 @@
+﻿Metric,Module,File,Class,Method,Avg
+# Samples,50.0,50.0,100.0,150,350.0
+Accuracy,4.83,4.81,4.78,4.74,4.79
+Completeness,4.75,4.71,4.93,4.59,4.75
+Readability,4.82,4.92,4.53,4.39,4.67
+Traceability,4.48,4.35,4.86,-,4.56
